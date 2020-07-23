@@ -1,7 +1,7 @@
 * `papichatformatter.*`
   * Description: All available permissions for PCF.
   * Default: OP (opped players get this by default)
-* `papichatformatter.colors`
+* `papichatformatter.coloredmessages`
   * Description: Allows the user to use color formatting codes in chat
   * Default: OP
 * `papichatformatter.reload`
